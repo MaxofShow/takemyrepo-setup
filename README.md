@@ -1,3 +1,5 @@
+[![Reviews on Take My Repo](https://takemyrepo.com/badge/gh/MaxofShow/takemyrepo-setup)](https://takemyrepo.com/gh/MaxofShow/takemyrepo-setup?tab=reviews)
+
 # Take My Repo setup
 
 ![Install this first: one command connects Claude Code, Codex and Cursor to Take My Repo](assets/takemyrepo-setup.png)
@@ -64,3 +66,6 @@ curl -fsSL https://raw.githubusercontent.com/MaxofShow/takemyrepo-setup/main/ins
 ## Licence
 
 MIT
+
+
+[![Reviews on Take My Repo](https://takemyrepo.com/badge/gh/MaxofShow/takemyrepo-setup)](https://takemyrepo.com/gh/MaxofShow/takemyrepo-setup?tab=reviews)
